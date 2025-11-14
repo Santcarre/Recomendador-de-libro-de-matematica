@@ -1,0 +1,928 @@
+﻿;BookName;Author;Language;Year;Country;Publisher;Pages;Abstract;Description;
+1;Principles of Mathematical Analysis (3rd ed.);Walter Rudin;English / Inglés;1976;Estados Unidos;McGraw-Hill;342;Texto clásico y riguroso de análisis real que abarca números reales, sucesiones, límites, diferenciación, integración de Riemann–Stieltjes y espacios métricos.;Presenta formalmente los fundamentos de la diferenciación y la integración, con demostraciones precisas y un enfoque axiomático del análisis real.;
+2;Analysis II;Terence Tao;English / Inglés;2022;India;Hindustan Book Agency;242;"Segundo volumen del curso de análisis de Tao; desarrolla la integración de Riemann, la diferenciación multivariable, las series de potencias y los teoremas de convergencia.";Profundiza en la diferenciación e integración de una y varias variables, incluyendo convergencia uniforme y aplicaciones analíticas.;
+3;Calculus, Volume 1: One-Variable Calculus, with an Introduction to Linear Algebra (2nd ed.);Tom M. Apostol;English / Inglés;1991;Estados Unidos;John Wiley & Sons;666;Curso formal que presenta primero la integral (como suma de Riemann) y luego la derivada, con énfasis en demostraciones y aplicaciones rigurosas.;Desarrolla la teoría de la integración y diferenciación en una variable con enfoque lógico y en el teorema fundamental del cálculo.;
+4;Calculus (4th ed.);Michael Spivak;English / Inglés;2008;Estados Unidos;Publish or Perish, Inc.;680;Tratado elegante y riguroso de cálculo diferencial e integral en una variable, con énfasis en las demostraciones y el razonamiento matemático.;Profundiza en los fundamentos teóricos de la diferenciación e integración de Riemann, con abundantes problemas demostrativos.;
+5;Real Analysis (4th ed., Classic Version);"H. L. Royden; Patrick Fitzpatrick";English / Inglés;2010;Estados Unidos;Prentice Hall (Pearson);505;Introducción moderna al análisis real: topología de R^n, teoría de medida, integración de Lebesgue, diferenciación casi en todas partes y espacios L^p.;Cubre la teoría de la integración de Lebesgue y su relación con la diferenciación, ofreciendo las bases para el análisis avanzado.;
+6;Real Mathematical Analysis;Charles C. Pugh;English / Inglés;2002;Estados Unidos;Springer;456;Texto visual e intuitivo que aborda sucesiones, continuidad, diferenciación, integración de Riemann, series y teoremas clásicos.;Explica la diferenciación e integración en una y varias variables, resaltando las conexiones geométricas y teoremas de Green y Stokes.;
+7;Real Analysis;N. L. Carothers;English / Inglés;2000;Reino Unido;Cambridge University Press;401;Curso de análisis real enfocado en funciones, series, espacios métricos y la transición hacia la medida e integración de Lebesgue.;Estudia la evolución de la integración de Riemann a Lebesgue, con énfasis en la convergencia de funciones y las propiedades de los espacios métricos.;
+8;Real Analysis: Modern Techniques and Their Applications (2nd ed.);Gerald B. Folland;English / Inglés;1999;Estados Unidos;Wiley;416;Tratado avanzado que cubre la teoría de medida y la integral de Lebesgue, los espacios L^p y las aplicaciones al análisis de Fourier.;Desarrolla rigurosamente la integración de Lebesgue y sus teoremas de diferenciación, base del análisis moderno.;
+9;Introduction to Real Analysis (4th ed.);"Robert G. Bartle; Donald R. Sherbert";English / Inglés;2018;Estados Unidos;Wiley;416;Introducción formal a los límites, continuidad, diferenciación e integración de Riemann con numerosos ejercicios graduados.;Proporciona los fundamentos del análisis real riguroso en una variable, incluyendo diferenciación e integración clásicas.;
+10;The Elements of Integration and Lebesgue Measure;Robert G. Bartle;English / Inglés;1995;Estados Unidos;Wiley-Interscience;192;Introducción concisa a la teoría de la medida y la integración de Lebesgue, enfocada en resultados fundamentales y ejemplos claros.;Describe la construcción y propiedades de la medida de Lebesgue, junto con los teoremas de convergencia Monótono y Dominado.;
+11;Mathematical Analysis II;Vladimir A. Zorich;Russian / Ruso;2004;Rusia;Springer (traducción del ruso);688;Segundo volumen que desarrolla el cálculo diferencial e integral multivariable, campos vectoriales y teoremas de integración múltiples.;Expone la diferenciación e integración en varias variables con enfoque en los teoremas de Gauss, Green y Stokes.;
+12;Introduction to Calculus and Analysis II/2;"Richard Courant; Fritz John";German / Alemán;1999;Alemania;Springer;412;Obra clásica que trata el cálculo multivariable, las integrales de línea y de superficie, y los teoremas de la divergencia y Stokes.;Expone la teoría y aplicaciones físicas del cálculo diferencial e integral en varias variables.;
+13;Advanced Calculus (Revised Edition);"Lynn H. Loomis; Shlomo Sternberg";English / Inglés;2014;Estados Unidos;World Scientific;596;Curso avanzado que unifica la diferenciación e integración en varias variables desde una perspectiva diferencial-geométrica.;Trata de forma moderna las formas diferenciales y la integración sobre variedades, generalizando el teorema fundamental del cálculo.;
+14;Measure and Integral: An Introduction to Real Analysis;"Richard L. Wheeden; Antoni Zygmund";English / Inglés;1977;Estados Unidos;CRC Press;288;Introducción compacta a la teoría de medida y la integral de Lebesgue, con aplicaciones a las series de Fourier y espacios L^p.;Enfatiza la relación entre la integración de Lebesgue y la diferenciación casi en todas partes, como base del análisis armónico.;
+15;Введение в действительный анализ (Introductory Real Analysis);"A. N. Kolmogorov; S. V. Fomin";Russian / Ruso;1957;Rusia;Nauka / Dover (traducción inglesa);416;Texto ruso fundamental que cubre espacios métricos, topología, funciones reales y los fundamentos de la integración de Lebesgue.;Presenta la transición del cálculo clásico al análisis moderno, introduciendo conceptos de medida, diferenciación e integración generalizada.;
+16;"General Topology
+Chapters 1–4";N. Bourbaki;English;2013;Germany;Springer Berlin Heidelberg;437;"Most branches of mathematics involve structures of a type different from
+the algebraic structures (groups, rings, fields, etc.) which are the subject
+of the book Algebra of this series: namely structures which give a
+mathematical content to the intuitive notions of limit, continuity and neigh-
+bourhood. These structures are the subject matter of the present book.
+Historically, the ideas of limit and continuity appeared very early
+in mathematics, notably in geometry, and their role has steadily increased
+with the development of analysis and its applications to the experimental
+sciences, since these ideas are closely related to those of experimental deter-
+mination and approximation. But since most experimental determinations
+are measurements, that is to say determinations of one or more numbers, it
+is hardly surprising that the notions of limit and continuity in mathematics
+were featured at first only in the theory of real numbers and its outgrowths
+and fields of application (complex numbers, real or complex functions of
+real or complex variables, Euclidean geometry and related geometries).
+In recent times it has been realized that the domain of applicability
+of these ideas far exceeds the real and complex numbers of classical
+analysis (see the Historical Note to Chapter I). Their essential content
+has been extracted by an effort of analysis and abstraction, and the result
+is a tool whose usefulness has become apparent in many branches of
+mathematics.
+In order to bring out what is essential in the ideas of limit, continuity
+and neighbourhood, we shall begin by analysing the notion of neighbourhood
+(although historically it appeared later than the other two). If we start
+from the physical concept of approximation, it is natural to say that a
+subset A ofaset E is a neighbourhood of an element a of A if, whenever
+we replace a by an element that ""approximates"" a, this new ele-
+ment will also belong to A, provided of course that the ""error"" involved is small enough; or, in other words, if all the points of E which are ""suf-
+ficiently near"" a belong to A. This definition is meaningful whenever
+precision can be given to the concept of sufficiently small error or of an
+element sufficiently near another. In this direction, the first idea was
+to suppose that the ""distance"" between two elements can be measured
+by a (positive) real number. Once the ""distance"" between any two
+elements of a set has been defined, it is clear how the ""neighbourhoods""
+of an element a should be defined : a subset will be a neighbourhood of a
+if it contains all elements whose distance from a is less than some preas-
+signed strictly positive number. Of course, we cannot expect to develop
+an interesting theory from this definition unless we impose certain conditions
+or axioms on the ""distance"" (for example, the inequalities relating the
+distances between the three vertices of a triangle which hold in Euclidean
+geometry should continue to hold for our generalized distance). In
+this way we arrive at a vast generalization of Euclidean geometry. It is
+convenient to continue to use the language of geometry : thus the elements
+or a set on which a ""distance"" has been defined are called points, and
+the set itself is called a space. We shall study such spaces in Chapter IX.
+So far we have not succeeded in freeing ourselves from the real numbers.
+Nevertheless, the spaces so defined have a great many properties which
+can be stated without reference to the ""distance"" which gave rise to them.
+For example, every subset which contains a neighbourhood of a is again
+a neighbourhood of a, and the intersection of two neighbourhoods
+of a is a neighbourhood of a. These properties and others have a
+multitude of consequences which can be deduced without any further
+recourse to the ""distance"" which originally enabled us to define neigh-
+bourhoods. We obtain statements in which there is no mention of
+magnitude or distance.
+We are thus led at last to the general concept of a topological space,
+which does not depend on any preliminary theory of the real numbers.
+We shall say that a set E carries a topological structure whenever we have
+associated with each element of E, by some means or other, a family
+of subsets of E which are called neighbourhoods of this element - provided
+of course that these neighbourhoods satisfy certain conditions (the axioms
+of topological structures). Evidently the choice of axioms to be imposed
+is to some extent arbitrary, and historically has been the subject of a
+great deal of experiment (see the Historical Note to Chapter I). The
+system of axioms finally arrived at is broad enough for the present needs
+of mathematics, without falling into excessive and pointless generality.
+A set carrying a topological structure is called a topological space and
+its elements are called points. The branch of mathematics which studies
+topological structures bears the name of Topology (etymologically, ""science
+of place"", not a particularly expressive name), which is preferred
+nowadays to the earlier (and synonymous) name of Analysis situs. To formulate the idea of neighbourhood we started from the vague
+concept of an element ""sufficiently near"" another element. Conversely,
+a topological structure now enables us to give precise meaning to the
+phrase ""such and such a property holds for all points sufficiently near a"" :
+by definition this means that the set of points which have this property is
+a neighbourhood of a for the topological structure in question.
+From the notion of neighbourhood there flows a series of other notions
+whose study is proper to topology : the interior of a set, the closure of
+a set, the frontier of a set, open sets, closed sets, and so on (see Chapter I,
+§ 1). For example, a subset A is an open set if, whenever a point a belongs
+to A, all the points sufficiently near a belong to A; in other words,
+if A is a neighbourhood of cach of its points. The axioms for neighbour-
+hoods have certain consequences for all these notions; for example, the
+intersection of two open sets is an open set (because we have supposed that
+the intersection of two neighbourhoods of a is a neighbourhood of a).
+Conversely, we can start from one of these derived notions instead of
+starting from the notion of a neighbourhood; for example, we may suppose
+that the open sets are known, and take as axioms the propertics of the
+family of open sets (one of these properties has just been stated, by way
+of example). We can then verify that, from knowledge of the open sets,
+the neighbourhoods can be reconstructed; the axioms for neighbourhoods
+are now consequences of the new axioms for open sets that we took as
+a starting point. Thus a topological structure can be defined in various
+different ways which are basically equivalent. In this book we shall
+start from the notion of open set, because the corresponding axioms are the
+simplest.
+Once topological structures have been defined, it is easy to make
+precise the idea of continuity. Intuitively, a function is continuous at
+a point if its value varies as little as we please whenever the argument
+remains sufficiently near the point in question. Thus continuity will
+have an exact meaning whenever the space of arguments and the space
+of values of the function are topological spaces. The precise definition is
+given in Chapter I, § 2.
+As with continuity, the idea of a limit involves two sets, each endowed
+with suitable structures, and a mapping of one set into the other. For
+example, the limit of a sequence of real numbers an involves the set
+N of natural numbers, the set R of real numbers, and a mapping of the
+former set into the latter. A real number a is then said to be a limit of
+the sequence if, whatever neighbourhood V of a we take, this neigh-
+bourhood contains all the a except for a finite number of values of n;
+that is, if the set of natural numbers n for which an belongs to V is
+a subset of N whose complement is finite. Note that R is assumed to
+carry a topological structure, since we are speaking of neigbourhoods;
+as to the set N, we have made a certain family of subsets play a particular part, namely those subsets whose complement is finite. This is a general
+fact: whenever we speak of limit, we are considering a mapping f of a
+set E into a topological space F, and we say that f has a point a of F
+as a limit if the set of elements x of E whose image f (x) belongs to
+a neighbourhood V of a [this set is just the ""inverse image"" 7(V)]
+belongs, whatever the neighbourhood V, to a certain family & of subsets
+of E, given beforehand. For the notion of limit to have the essential
+properties ordinarily attributed to it, the family & must satisfy certain
+axioms, which are stated in Chapter I, § 6. Such a family 8 of subsets
+of E is called a filter on E. The notion of a filter, which is thus inseparable
+from that of a limit, appears also in other contexts in topology; for example,
+the neighbourhoods of a point in a topological space form a filter.
+The general study of all these notions is the essential purpose of Chapter I.
+In addition, particular classes of topological spaces are considered there,
+spaces which satisfy more restrictive axioms, or spaces obtained by parti-
+cular procedures from other given spaces.
+As we have already said, a topological structure on a set enables one
+to give an exact meaning to the phrase ""whenever x is sufficiently
+near a, x has the property P|x|"". But, apart from the situation
+in which a ""distance"" has been defined, it is not clear what meaning
+ought to be given to the phrase ""every pair of points x, y which are suffi-
+ciently near cach other has the property Pix, y]"", since a priori
+we have no means of comparing the neighbourhoods of two different
+points. Now the notion of a pair of points near to each other arises fre-
+quently in classical analysis (for example, in propositions which involve
+uniform continuity). It is therefore important that we should be able
+to give a precise meaning to this notion in full generality, and we are
+thus led to define structures which are richer than topological structures,
+namely uniform structures. They are the subject of Chapter II.
+The other chapters of this Book are devoted to questions in which,
+in addition to a topological or uniform structure, there is some other
+structure present. For example a group which carries a suitable topology
+(compatible in a certain sense with the group structure) is called a topo-
+logical group. Topological groups are studied in Chapter III, and we
+shall see there in particular how every topological group can be endowed
+with certain uniform structures.
+In Chapter IV we apply the preceding principles to the field of rational
+numbers. This enables us to define the field of real numbers; because
+of its importance, we study it in considerable detail. In the succeeding
+chapters, starting from the real numbers, we define certain topological
+spaces which are of particular interest in applications of topology to
+classical geometry : finite-dimensional vector spaces, spheres, projective
+spaces, etc. We consider also certain topological groups closely related to the additive group of real numbers, which we characterize axiomatically,
+and this leads us to the definition and elementary properties of the most
+important functions of classical analysis: the exponential, logarithmic
+and trigonometric functions.
+In Chapter IX we revert to general topological spaces, but now with
+a new instrument, namely the real numbers, at our disposal. In particular
+we study spaces whose topology is defined by means of a ""distance"";
+these spaces have properties, some of which cannot be extended to more
+general spaces. In Chapter X we study sets of mappings of a topological
+space into a uniform space (function spaces); these sets, suitably topologized,
+have interesting properties which already play an important part in classi-
+cal analysis.";This is the softcover reprint of the English translation of 1971 (available from Springer since 1989) of the first 4 chapters of Bourbaki's Topologie générale. It gives all the basics of the subject, starting from definitions. Important classes of topological spaces are studied, uniform structures are introduced and applied to topological groups. Real numbers are constructed and their properties established. Part II, comprising the later chapters, Ch. 5-10, is also available in English in softcover.;
+17;General Topology and Applications;Susan J. Andima;English;2020;United States of America;CRC Press;440;"topology but its applications. In addition to papers in general topology and set
+theoretic topology, we find here papers with motivations from topological groups
+and semigroups, convergence structures, functional analysis, topological algebra,
+category theory, Lie group theory, topological dynamics, computer science and
+several other disciplines. We hope that these articles will give some further insight
+into the relationship between general topology and other areas of mathematics.
+Several factors led to the success of this conference at The College of Staten
+Island. There was strong administrative support at every level. President Edmond
+L. Volpe enthusiastically backed his Dean of Science, Richard Resch - in granting
+the conference sufficient resources. Professor Jane Coffee, Chair of Mathematics,
+was an instrumental member of the local organizing committee. Ms. Marie
+Anderson very efficiently and patiently typed all the abstracts and some of the
+manuscripts. Together, they assured a pleasant conference for the participants.
+Some financial and administrative backing came from Baruch College and The
+City College, both of The City University of New York, the C. W. Post Campus of
+Long Island University, the New York Academy of Sciences, Notre Dame College
+of Saint John's University, and Wesleyan University. This and the tradition of the
+conference allowed us to offer reasonable support to the invited speakers, and
+encouraged other topologists to contribute talks. We wish to thank all the
+participants for the positive atmosphere that made the conference thoroughly
+enjoyable, and the authors for the 27 articles that are contained in these
+proceedings.
+Finally, we wish to thank the anonymous referees, whose careful work and
+adherence to deadlines led to the quality and timely appearance of this volume.";This book is based on the proceedings of the Fifth Northeast Conference on General Topology and Applications, held at The College of Staten Island – The City University of New York. It provides insight into the relationship between general topology and other areas of mathematics.;
+18;"General Topology
+Metric Spaces, Dedekind Cut, Isometries, and Hilbert Cube";Vipul Kakkar;English;2025;Germany;De Gruyter;246;"Preface Although the topology has originated in different manners, it is a good idea to learn metric space first and then topology. Therefore the present book is completely dedicated to metric spaces and their topology. This subject is a necessity for many mathematical specialties and other fields. One is likely to approach the topic from their own perspective. The present book is an outcome of my lecture notes, which were prepared to teach topology at the Central University of Rajasthan, India. This book tries to answer the questions asked during the classroom teaching, either by me or by the students. The book starts with a basic fundamental question: “What is a set?” Why an axiomatic system is required. In the first chapter, the Zermelo–Freenkel axiomatic system is discussed. The complete description of the various number systems has been discussed in the first chapter. The constructions of the real number system with the help of Dedekind cuts and Cauchy sequences are discussed in the Chapters 1 and 5, respectively. Chapter 2 starts with the definition of a metric space. In this chapter, various examples and properties of the metric spaces and normed spaces are discussed. Also, the distances between the sets in metric spaces and the Gromov–Hausdorff distance are discussed. Chapter 3 is devoted to maps between metric spaces. The first section discusses continuous maps and their properties. The second section discusses homeomorphisms and their properties. The third section discusses equivalent metrics. The notions of Lipschitz equivalent and topological equivalent metrics are discussed. In the fourth section the isometry between metric spaces is discussed. The fifth section discusses the finite metric spaces and their embedding in Euclidean spaces. In Chapter 4, metrics on the product and quotient sets are discussed. Again, the metric-preserving maps are discussed in this setting. Chapter 5 is devoted to sequences in metric spaces. The first section deals with convergent sequences and their properties. The second section discusses complete metric spaces and their properties. In the fifth section the completion of a metric space is discussed. In the fourth section the real number system is obtained via the completion of the rationals, which is an incomplete metric space. In the fifth section, the Baire category theorem and its applications are discussed. Chapter 6 is devoted to compact metric spaces. The first section discusses their properties. In the second section, some equivalence of compactness is discussed. In the third section the Hilbert cube is discussed, and it is proved that a compact metric space can be embedded in the Hilbert cube as a closed set. The fourth section discusses the Cantor set, and it is shown that a compact metric space is a continuous image of the Cantor set. The last chapter is about connected metric spaces. Various properties of connected spaces are discussed in the first and second sections. The last section discusses the pathconnected metric spaces. A book cannot be completed without the help of others. First of all, I am thankful to my teachers, Prof. Ramji Lal (retired) and Prof. R. P. Shukla, University of Allahabad, https://doi.org/10.1515/9783111636085-201
+
+VIII � Preface Prayagraj, for their constant encouragement. I am also grateful to Prof. D. P. Choudhary (retired), University of Allahabad, Prayagraj, for pointing out various errors in this book. However, if there are any errors left, I am the only one responsible for them. I will be thankful to the readers if they can let me know any kind of errors in the book. I am very thankful to the editorial team of De Gruyter, especially Dr. Ranis N. Ibragimov. He was very helpful at various stages. I am thankful to my parents, Mr. V. K. Khattri and Mrs. Gaytri Khattri, for their constant moral support. Last but not least, my wife Vinny has my sincere gratitude for her patience, unwavering support, and encouragement all across my life. Central University of Rajasthan India";This book is dedicated to metric spaces and their topology. The book starts with ZFC axioms. The real number system is constructed by both the Dedekind cut and the Cauchy sequence approach. The various examples and properties of metric spaces and normed linear spaces are discussed. The different distances between the sets are highlighted. The research work on metric-preserving maps and isometries on different p-norms has been discussed. Homeomorphism and different equivalent metrics have also been discussed. A detailed description of a metric on the product and the quotient set is also provided. The completion of a metric space as a universal property and applications of the Baire Category Theorem are covered. A special focus is on compactness and the relation between a compact metric space, the Hilbert Cube, and the Cantor set. The properties of connected and path-connected metric spaces are provided.;
+19;A Brief Introduction to General Topology;Richard P. Millspaugh;English;2024;United States of America;Richard Millspaugh;96;"The material in this text is intended to be accessible to undergraduates who have
+had an introduction to elementary set theory and proof techniques. While I have
+included a brief review of some important ideas from set theory, I make no attempt
+here to offer a full treatment of that material.
+There are several ways that one might introduce students to topology in a one
+semester undergraduate course. For this text I have chosen to include sufficient
+material from general topology to prove the two main topological results found in
+a standard first semester calculus course: the Intermediate Value Theorem and the
+Extreme Value Theorem. This material can be found in Chapters 2 through 6 and
+makes up the bulk of the text. I have chosen not to approach these topics though
+use of the standard euclidean metric. Instead, I define the standard topology onR in terms of the usual order on R. A brief introduction to metric topologies is
+included in the Appendix.
+I also omit topics that require discussion of the Axiom of Choice. In particular
+I do not define infinte cartesian products or the usual topologies on those products.
+While I have included a proof that the product of two compact spaces is compact,
+there is no mention of the general Tychonoff Theorem.";The material in this text is intended to be accessible to undergraduates who have had an introduction to elementary set theory and proof techniques. It includes sufficient material from general topology to prove the two main topological results found in a standard first semester calculus course: the Intermediate Value Theorem and the Extreme Value Theorem. This material can be found in Chapters 2 through 6 and makes up the bulk of the text. Rather than approaching these topics through use of the standard euclidean metric, it defines the standard topology on R in terms of the usual order on R. A brief introduction to metric topologies is included in the Appendix.;
+20;"Topology
+An Introduction";Stefan Waldmann;English;2014;Germany;Springer International Publishing;136;"The basic idea of topology is to axiomatize the properties of open subsets in R"":
+one can take arbitrary unions and finite intersections of open subsets to obtain again
+open subsets, and the empty set as well as the total space are open, too. This already
+provides the precise definition of a topology, i.e. a collection of subsets of a set M
+which should be regarded as ""open"". A key feature of continuous functions on R"" is
+that a function is continuous iff the inverse images of open subsets are again open.
+This observation can then be turned into the definition of continuity for maps between
+topological spaces. With these two definitions one has already the core ingredients
+to develop the theory of general topological space, called general topology or point
+set topology.
+In these notes we will give some first introduction to topology. The field of topol-
+ogy is a very classical part of mathematics which every student should be exposed to
+at least once. Many of the notions we will encounter will be helpful if not crucial to
+understand more advanced topics in mathematics, in particular in functional analysis,
+differential geometry, and algebraic topology, to name just a few. Nevertheless, these
+notes provide only an overview and it will remain a task for the reader to continue
+at other more advanced texts whenever this is needed.
+A guiding principle throughout this text will be the situation in R"" which we
+would like to generalize somehow as far as possible, or at least very far. This way we
+will obtain topological spaces sharing not too many features with R"" but providing
+some new and sometimes very unexpected properties. One major difficulty in general
+topology will be to handle this zoo of new notions and effects in a reasonable way. It
+will be very important to understand which of the new features of topological spaces
+occur in many other contexts and have some general interest and which of them
+provide only rather pathological behaviour. We will only discuss a certain small part
+of the possible features and their mutual relations.
+One of the major advantages of topology is that after passing to the general
+framework, many theorems become very easy, sometimes almost trivial. Of course,
+some other difficulties show up and make the whole theory interesting. A good
+example for the former is the continuity of the composition of two continuous maps, the latter is illustrated e.g. by the complications caused by the difference of continuity
+using nets or filters and sequential continuity.
+The material is presented in several chapters, the first four of them can be seen as
+the core of the course. After introducing topological spaces and continuous functions
+we discuss many additional features and properties in Chap. 2. Here a particular focus
+is on the notions of neighbourhoods, interior and closure of subsets, the connected-
+ness properties of topological spaces, and the separation axioms. While both for
+connectedness and separation there exists a zoo of notions we have focused here on
+the very basic and most important ones. Then Chap. 3 deals with some fundamental
+constructions of topological spaces being build out of other topological spaces. Here
+the topological manifolds point into the direction of differential geometry, while final
+and initial topologies are used in many places, in particular in functional analysis but
+also in various quotient constructions in algebraic topology and differential geom-
+etry. Chapter 4 contains a detailed analysis of the notions of convergence. Here we
+need new concepts if the topological spaces do no longer satisfy the first axiom of
+countability: nets and filters enter as the more generic and more powerful notions
+compared to sequences. In Chap. 5 we introduce the concepts of compactness and
+sequential compactness. Compact spaces usually show a much simpler and nicer
+behaviour in many ways, so understanding them in quite some detail usually pro-
+vides a good starting point when moving on to the non-compact case for any sort
+of problem. One of the most important theorems in general topology is Tikhonov's
+Theorem stating that a Cartesian product of compact spaces will be again compact.
+The applications of this theorem are indeed overwhelming and we indicate only few
+of them in the discussion of Tikhonov's Theorem.
+After these four chapters, the following two contain some more particular topics:
+in Chap. 6 we consider continuous functions and show the four main theorems on con-
+tinuous functions: Urysohn's Lemma and Tietze's Theorem provide the existence of
+many continuous functions with certain properties once the topological space enjoys
+the appropriate separation axioms. The Stone-Weierstraß Theorem gives a simple and
+easy to handle criterion when arbitrary continuous functions can be approximated by
+simpler ones. Finally, the Arzelà-Ascoli Theorem characterizes the compact subsets
+of continuous functions. Chapter 7 continues with a detailed discussion of Baire's
+Theorem. The notion of meager subsets generalizes the nowhere dense subsets in a
+very useful way. The statement of Baire's Theorem has many applications, mainly in
+functional analysis. We conclude this short introduction to topology with some rather
+surprising and amusing facts on the discontinuities of functions which are obtained
+by limit processes from continuous ones.
+In a small appendix we collect some useful formulas from set theory and give a
+precise formulation of Zorn's Lemma and the Axiom of Choice as it is used in the
+main text. However, this is far from being an introduction to set theoretic concepts
+but just a cheat sheet instead.
+It is clear that such an important and classical field of mathematics like topology
+can hardly be covered by such a small book. For a more detailed approach and also
+for several other topics which are not covered in the following, we would like refer to
+the textbooks [3, 13, 17, 27, 32]. Here one finds additional references, further details and examples as well as many more advanced topics of topology. After mastering the
+general aspects of topology as presented here, one may want to continue in various
+directions: algebraic topology including homotopy and sheaf theory is treated in
+textbooks like [4, 5, 8, 31, 33], differential topology and topological manifolds are
+discussed in e.g. [12, 22]. The whole world of functional analysis is clearly to vast
+to describe, but first introductions can be found e.g. in [20, 28, 29, 35] to name only
+a few.
+As a last word of guidance, it should be clear that whenever one wants to learn
+some topic in mathematics some labour is needed: there are plenty of exercises which
+help to deepen the understanding of the core text. They also provide some additional
+examples and open the horizon for further developments of the theory.";"This book provides a concise introduction to topology and is necessary for courses in differential geometry, functional analysis, algebraic topology, etc. Topology is a fundamental tool in most branches of pure mathematics and is also omnipresent in more applied parts of mathematics. Therefore students will need fundamental topological notions already at an early stage in their bachelor programs.
+
+While there are already many excellent monographs on general topology, most of them are too large for a first bachelor course. Topology fills this gap and can be either used for self-study or as the basis of a topology course.";
+21;Encyclopedia of General Topology;K.P. Hart;English;2003;Netherlands;Elsevier Science;536;"General Topology has experienced rapid growth during the
+past fifty years, and nowadays its language and concepts
+pervade much of modern day mathematics. This book is
+intended for a broad community of scholars and students
+working in mathematics and other areas who want to be-
+come acquainted quickly with the terminology and ideas of
+General Topology that may be relevant to their work. Thus
+the book provides a source where the specialist and non-
+specialist alike can find short introductions to both the basic
+theory and the newest developments in General Topology.
+Because the book is designed for the reader who wants
+to get a general view of the terminology with minimal time
+and effort there are very few proofs given; on occasion a
+sketch of an argument will be given, more to illustrate a no-
+tion than to justify a claim. We assume that the reader has
+a rudimentary knowledge of Set Theory, Algebra, Geometry
+and Analysis. A reader who wants to study the subject matter
+of one or more of the articles systematically (or who wants
+to see the proof of a particular result) will find sufficient ref-
+erences at the end of each article as well as in the books in
+our list of standard references.";"This book is designed for the reader who wants to get a general view of the terminology of General Topology with minimal time and effort. The reader, whom we assume to have only a rudimentary knowledge of set theory, algebra and analysis, will be able to find what they want if they will properly use the index. However, this book contains very few proofs and the reader who wants to study more systematically will find sufficiently many references in the book.
+Key features:
+
+• More terms from General Topology than any other book ever published• Short and informative articles• Authors include the majority of top researchers in the field• Extensive indexing of terms";
+22;"
+A General Topology Workbook";Iain T. Adamson;English;2012;Germany;Springer International Publishing;152;"This book has been called a Workbook to make it clear from the start
+that it is not a conventional textbook. Conventional textbooks proceed
+by giving in each section or chapter first the definitions of the terms
+to be used, the concepts they are to work with, then some theorems
+involving these terms (complete with proofs) and finally some examples
+and exercises to test the readers' understanding of the definitions and
+the theorems. Readers of this book will indeed find all the conventional
+constituents-definitions, theorems, proofs, examples and exercises-
+but not in the conventional arrangement.
+In the first part of the book will be found a quick review of the
+basic definitions of general topology interspersed with a large num-
+ber of exercises, some of which are also described as theorems. (The
+use of the word Theorem is not intended as an indication of difficulty
+but of importance and usefulness.) The exercises are deliberately not
+""graded""-after all the problems we meet in mathematical ""real life"" do
+not come in order of difficulty; some of them are very simple illustrative
+examples; others are in the nature of tutorial problems for a conven-
+tional course, while others are quite difficult results. No solutions of
+the exercises, no proofs of the theorems are included in the first part of
+the book-this is a Workbook and readers are invited to try their hand
+at solving the problems and proving the theorems for themselves. I
+have been persuaded, with some reluctance, to offer suggestions about
+how to tackle the exercises which are not entirely straightforward;
+really dedicated Workbook-ers should ignore these! The second part
+of the book contains complete solutions to all but the most utterly
+trivial exercises and complete proofs of the theorems.
+It has been widely recognised that general topology is a branch
+of mathematics particularly well adapted to independent study based
+on material carefully prepared by a teacher who otherwise gives min-
+imal assistance. The most celebrated practitioner of this method was
+R.L. Moore (1882-1974) whose success with it is legendary. One factor in Moore's success must have been his insistence on hand-picking his
+students, preferring those who came to him tabula rasa. Few of his
+imitators and followers have enjoyed the luxury of being able to do this
+and have had to adapt his method to their more mundane
+circumstances. This book has grown from my attempts to provide
+a self-learning introduction to general topology for several generations
+of students in The University of Dundee, not all of whom would have
+been selected by Moore-though all of them responded enthusiastically
+to the method.
+My Dundee students were presented, by instalments, with the
+introductory material and the exercises (though with much less
+generous hints than appear in the book) and were given the solutions
+only after the class had met to discuss the problems. Not all the
+students solved every problem for themselves, but there was a much
+higher participation rate than in conventional lecture courses. Two
+students who tackled the course by virtually unsupervised reading had
+particularly marked success.
+In a class situation it is easy to ensure that students do not see
+the solutions to the exercises before they have tried to solve them; it
+is not so easy when exercises and solutions appear between the same
+two covers. But my readers are reminded that this is a Workbook and
+they are warmly invited to work at the exercises before turning to the
+solutions.
+I must put on record my thanks to the Dundee students who have
+worked so cheerfully with the contents of this book, especially Malcolm
+Dobson and Ross Anderson. I am also deeply indebted to my friend
+Keith Edwards for his meticulous assistance, both typographical and
+mathematical. My gratitude to my wife for her encouragement during
+the writing and typesetting of this book is beyond measure.";"This book has been called a Workbook to make it clear from the start that it is not a conventional textbook. Conventional textbooks proceed by giving in each section or chapter first the definitions of the terms to be used, the concepts they are to work with, then some theorems involving these terms (complete with proofs) and finally some examples and exercises to test the readers' understanding of the definitions and the theorems. Readers of this book will indeed find all the conventional constituents--definitions, theorems, proofs, examples and exercises but not in the conventional arrangement. In the first part of the book will be found a quick review of the basic definitions of general topology interspersed with a large num ber of exercises, some of which are also described as theorems. (The use of the word Theorem is not intended as an indication of difficulty but of importance and usefulness. ) The exercises are deliberately not ""graded""-after all the problems we meet in mathematical ""real life"" do not come in order of difficulty; some of them are very simple illustrative examples; others are in the nature of tutorial problems for a conven tional course, while others are quite difficult results. No solutions of the exercises, no proofs of the theorems are included in the first part of the book-this is a Workbook and readers are invited to try their hand at solving the problems and proving the theorems for themselves.";
+23;Introduction to Topology;Tej Bahadur Singh;English;2020;"
+Singapore";Springer Nature Singapore;452;"This book is intended as an introductory text for senior undergraduate and beginning graduate students of mathematics. Historically, topology has roots scattered in the nineteenth-century works on analysis and geometry. The term “topology” (actually “topologie” in German) was coined by J. B. Listing in 1836. The seminal work of Henri Poincaré (“Analysis Situs” and its ﬁve Supplements published during 1895–1909) marks the beginning of the subject of (combinatorial) topology. By the late twenties, topology has evolved as a separate discipline, and it is now a broad subject with many branches, broadly categorized as algebraic topology, general topology (or point-set topology), and geometric topology (or the theory of manifolds). Today, point-set topology is the main language for a wide variety of mathematical disciplines, while algebraic topology serves as a powerful tool for studying the problems in geometry and many other areas of mathematics. The purpose of the present work is to introduce the rudiments of general topology and algebraic topology as a part of the basic vocabulary of mathematics for higher studies. There are some excellent textbooks and treatises on the subject, but they mostly require a level of maturity and sophistication on the part of the reader which is rather beyond what is achieved in mathematics undergraduate courses at many universities. Our objective is to make the basics of general topology and algebraic topology easily comprehensible to average students and thereby encourage them to study the subject. Of course, no claim of originality can be made in writing a book at this level. My contribution, if any, is one of presentation and selection of the material. We have included a study of elementary properties of topological groups and transformation groups because these partly geometric objects form a rich territory of interesting examples in topology and geometry and play an increasingly important role in modern mathematics and physics. The book can be organized into three main parts. The ﬁrst part comprises Chaps. 1–7 and can be considered as the core of the book. The notions of topological spaces, continuous functions, connectedness, convergence, compactness, and countability axioms are treated in these chapters. We also learn a useful method of topologizing the Cartesian product of a collection of topological spaces in Chap. 2. vii The discussion of quotient spaces has been postponed until Chap. 5, for many of these spaces can easily be realized after having seen certain theorems about compactness. In fact, we study in Chap. 6 various methods of forming new spaces from old ones. The material of this part is now used in several branches of mathematics and is suitable for a one-semester ﬁrst course in general topology for advanced undergraduates. The second part consists of Chaps. 8–11, where some more topics of point-set topology, speciﬁcally separation axioms, paracompactness, metrizability, completeness, and function spaces, are treated. The results of Chaps. 10 and 11 are independent of the discussions held in Chaps. 8 and 9 and important to analysts. We feel that an understanding of topological groups is advantageous to the students of several branches of mathematics. Accordingly, Chap. 12 is devoted to pretty basic information on topological groups and Chap. 13 is concerned with the action of topological groups on topological spaces and associated orbit spaces. The latter chapter also contains a brief discussion on geometric motions of Euclidean spaces. The reader is introduced to the realm of algebraic topology with the discussion of fundamental groups and covering spaces in the last two chapters (Chaps. 14–15). We have provided enough material in the appendices to make the book self-contained. In fact, necessary background knowledge about sets, functions, countability, and ordinal numbers can be acquired from Appendix A. Some important properties of the real numbers, complex numbers, and quaternionic numbers are briefly discussed in Appendix B. However, the reader of the book who has an elementary knowledge of real analysis, group theory, and linear algebra, usually taught at the undergraduate level, would gain a deeper appreciation of the contents. The text was originally published under the title “Elements of Topology”. In this edition, we have attempted to correct errors, typographical and otherwise, and remove obscurities found in the ﬁrst edition. Although the basic outline remains the same, many changes in details have been made. These consist mainly in reorganizing the contents and, where possible, simplifying the proofs; in certain cases, proofs have been completely rewritten. Certain results relegated to exercises in the ﬁrst edition have been presented in the main body of the text to complement discussions on some topics. Appreciating the comments of one of the reviewers of the previous edition, we have added more entries in the index of the present edition. It is hoped that the reader will ﬁnd the new treatment of the subject readily comprehensible. Solutions to all the exercises in the book are available separately to instructors.";Topology is a large subject with several branches, broadly categorized as algebraic topology, point-set topology, and geometric topology. Point-set topology is the main language for a broad range of mathematical disciplines, while algebraic topology offers as a powerful tool for studying problems in geometry and numerous other areas of mathematics. This book presents the basic concepts of topology, including virtually all of the traditional topics in point-set topology, as well as elementary topics in algebraic topology such as fundamental groups and covering spaces. It also discusses topological groups and transformation groups. When combined with a working knowledge of analysis and algebra, this book offers a valuable resource for advanced undergraduate and beginning graduate students of mathematics specializing in algebraic topology and harmonic analysis.;
+24;General Topology An Introduction;Tom Richmond;English;2020;Germany;De Gruyter;326;"Topology is the study of continuous deformations. It is an abstract geometry
+which is not concerned with properties such as area, length, or shape, which
+may change as an object is continuously deformed, but rather with more
+fundamental properties such as connectedness. As the study of continuous
+deformations, topology includes the study of continuity, limits, and
+convergence. Thus, topology may be viewed as the formal study of nearness.
+
+While topological concepts can be identified in much earlier work, the
+development of topology as a separate discipline was strongly influenced by
+the push in the mid-1800s by Karl Weierstrass, Georg Friedrich Bernhard
+Riemann, and others to put mathematics on a solid formal foundation, and
+later that century, by Georg Cantor and Richard Dedekind. The foundations
+of the specific areas of general topology presented in this book were started
+in the early 1900s by Felix Hausdorff and Maurice Frechet and continued by
+Pavel Alexandroff, Pavel Urysohn, and Nicholas Bourbaki, among many
+others.
+
+Topology has developed into a broad and useful area encompassing far too
+much to be included in any single book. This book provides a solid
+introduction to basic concepts and applications of general topology and lays
+the foundation for continued study in topology. Much of early topology was
+developed to put analysis on a solid foundation, and introductory topology is
+often presented as a handmaiden of analysis and an introduction to
+algebraic topology. A distinguishing feature of this text is the additional
+emphasis on the connections between topology and order, which are
+fundamental to applications in computer science. Many of the techniques
+introduced in the latter half of the book are part of the growing area of asymmetric topology, which addresses topological spaces in which a point x
+having a neighborhood disjoint from y does not imply that y has a
+neighborhood disjoint from x (spaces which are not T1 ), or distance
+functions (quasi-metrics) q which may allow the distance from x to y to be
+different from the distance from y to x.
+
+After the preliminaries in Chapter -0, Chapters - 1-7 contain a classical
+introduction to general topology, motivated and developed from intuitive
+ideas. Boundary points are used to introduce open and closed sets. The
+quotient topology is developed as the topology of saturated open sets
+relative to an equivalence relation. Before continuity is defined,
+homeomorphisms are introduced as bijections between the points and open
+sets of two topological spaces. Most of this material should be covered in an
+introductory topology course. The topics after the Chapter - 7 provide some
+traditional and some modern applications of introductory general topology.
+
+An equivalence relation on a set X is essentially equality of some specified
+attribute of the elements of X. A partial order on some attribute of the
+elements of X gives a quasiorder on the elements of X. That is, a partial order
+on the equivalence classes from an equivalence relation on X gives a
+quasiorder on X. Such constructions clearly fall in the area of discrete
+mathematics, and with the traditional focus of topology applied to the
+continuous mathematics used in analysis, it may be surprising to find that
+this construction yields a topology on X. Indeed, if X is finite, every topology
+arises from a quasiorder, so the study of topology on finite sets may be
+rephrased as the study of quasiorders. This is done in Chapter - 8.
+Computers only deal with finite sets: n can only be represented by a finite
+rational decimal approximation, and line segments contain only finitely many
+points (pixels). Convergence, continuity, and nearness in computer
+applications thus require topologies on finite sets. The discrete techniques
+needed for these applications are a recurring theme of this book.
+
+After viewing topologies as (quasi-)orders in Chapter - 8, Chapter - 9
+investigates some classical results about orders on collections of topologies.
+Chapter - 10 considers topologies on ordered sets. Further connections
+between topology and order are given in Chapters - 11 and - 12, particularly
+in the sections on quasi-metrics, quasi-uniformities, and partial metrics.
+Distance functions, or metrics, are extremely useful in defining nearness,
+convergence, and topologies. Typically distance functions are assumed to
+satisfy properties of the familiar Euclidean distances between points in the
+real line or in the Euclidean plane. Variations of distance functions which do
+not behave exactly as the Euclidean distance function occur in many natural ways and are the topic of much research. For example, the distance from a to
+b may differ from the distance from b to a when driving in a city with one-
+way streets. Or, motivated by loss of resolution situations, the distance from
+one pixel to itself (or from New York to New York) may be greater than zero.
+Some variations of distance functions are introduced in Chapter - 11.
+Chapter - 12 introduces uniform spaces, which provide a global approach to
+specifying nearness to points. Chapter - 13 formally returns to the classical
+topological idea of continuous deformation applied not only to points, but to
+curves or sets in the plane. This chapter lays the groundwork for further
+study in algebraic topology and is motivated by the question of whether two
+disjoint planar sets moving continuously may go from being disjoint to
+having overlapping interiors without first having their boundaries touch.
+
+Another important part of this book is the assortment of exercises. There are
+over 740 exercises designed to reinforce the concepts, illustrate further
+applications, and suggest areas for continued investigation.";The first half of the book provides an introduction to general topology, with ample space given to exercises and carefully selected applications. The second half of the text includes topics in asymmetric topology, a field motivated by applications in computer science. Recurring themes include the interactions of topology with order theory and mathematics designed to model loss-of-resolution situations.;
+25;A Concise Course in Algebraic Topology;J. P. May;English;1999;United States of America;University of Chicago Press;243;"The first year graduate program in mathematics at the University of Chicago
+consists of three three-quarter courses, in analysis, algebra, and topology. The first
+two quarters of the topology sequence focus on manifold theory and differential
+geometry, including differential forms and, usually, a glimpse of de Rham cohomol-
+ogy. The third quarter focuses on algebraic topology. I have been teaching the
+third quarter off and on since around 1970. Before that, the topologists, including
+me, thought that it would be impossible to squeeze a serious introduction to al-
+gebraic topology into a one quarter course, but we were overruled by the analysts
+and algebraists, who felt that it was unacceptable for graduate students to obtain
+their PhDs without having some contact with algebraic topology.
+This raises a conundrum. A large number of students at Chicago go into topol-
+ogy, algebraic and geometric. The introductory course should lay the foundations
+for their later work, but it should also be viable as an introduction to the subject
+suitable for those going into other branches of mathematics. These notes reflect
+my efforts to organize the foundations of algebraic topology in a way that caters
+to both pedagogical goals. There are evident defects from both points of view. A
+treatment more closely attuned to the needs of algebraic geometers and analysts
+would include Cech cohomology on the one hand and de Rham cohomology and
+perhaps Morse homology on the other. A treatment more closely attuned to the
+needs of algebraic topologists would include spectral sequences and an array of
+calculations with them. In the end, the overriding pedagogical goal has been the
+introduction of basic ideas and methods of thought.
+Our understanding of the foundations of algebraic topology has undergone sub-
+tle but serious changes since I began teaching this course. These changes reflect
+in part an enormous internal development of algebraic topology over this period,
+one which is largely unknown to most other mathematicians, even those working in
+such closely related fields as geometric topology and algebraic geometry. Moreover,
+this development is poorly reflected in the textbooks that have appeared over this
+period.
+Let me give a small but technically important example. The study of gen-
+eralized homology and cohomology theories pervades modern algebraic topology.
+These theories satisfy the excision axiom. One constructs most such theories ho-
+motopically, by constructing representing objects called spectra, and one must then
+prove that excision holds. There is a way to do this in general that is no more dif-
+ficult than the standard verification for singular homology and cohomology. I find
+this proof far more conceptual and illuminating than the standard one even when
+specialized to singular homology and cohomology. (It is based on the approxima-
+tion of excisive triads by weakly equivalent CW triads.) This should by now be a standard approach. However, to the best of my knowledge, there exists no rigorous
+exposition of this approach in the literature, at any level.
+More centrally, there now exist axiomatic treatments of large swaths of homo-
+topy theory based on Quillen's theory of closed model categories. While I do not
+think that a first course should introduce such abstractions, I do think that the ex-
+position should give emphasis to those features that the axiomatic approach shows
+to be fundamental. For example, this is one of the reasons, although by no means
+the only one, that I have dealt with cofibrations, fibrations, and weak equivalences
+much more thoroughly than is usual in an introductory course.
+Some parts of the theory are dealt with quite classically. The theory of fun-
+damental groups and covering spaces is one of the few parts of algebraic topology
+that has probably reached definitive form, and it is well treated in many sources.
+Nevertheless, this material is far too important to all branches of mathematics to
+be omitted from a first course. For variety, I have made more use of the funda-
+mental groupoid than in standard treatments,1 and my use of it has some novel
+features. For conceptual interest, I have emphasized different categorical ways of
+modeling the topological situation algebraically, and I have taken the opportunity
+to introduce some ideas that are central to equivariant algebraic topology.
+Poincare duality is also too fundamental to omit. There are more elegant ways
+to treat this topic than the classical one given here, but I have preferred to give the
+theory in a quick and standard fashion that reaches the desired conclusions in an
+economical way. Thus here I have not presented the truly modern approach that
+applies to generalized homology and cohomology theories.2
+The reader is warned that this book is not designed as a textbook, although
+it could be used as one in exceptionally strong graduate programs. Even then, it
+would be impossible to cover all of the material in detail in a quarter, or even in a
+year. There are sections that should be omitted on a first reading and others that
+are intended to whet the student's appetite for further developments. In practice,
+when teaching, my lectures are regularly interrupted by (purposeful) digressions,
+most often directly prompted by the questions of students. These introduce more
+advanced topics that are not part of the formal introductory course: cohomology
+operations, characteristic classes, K-theory, cobordism, etc., are often first intro-
+duced earlier in the lectures than a linear development of the subject would dictate.
+These digressions have been expanded and written up here as sketches without
+complete proofs, in a logically coherent order, in the last four chapters. These
+are topics that I feel must be introduced in some fashion in any serious graduate
+level introduction to algebraic topology. A defect of nearly all existing texts is
+that they do not go far enough into the subject to give a feel for really substantial
+applications: the reader sees spheres and projective spaces, maybe lens spaces, and
+applications accessible with knowledge of the homology and cohomology of such
+spaces. That is not enough to give a real feeling for the subject. I am aware that
+this treatment suffers the same defect, at least before its sketchy last chapters.
+Most chapters end with a set of problems. Most of these ask for computa-
+tions and applications based on the material in the text, some extend the theory
+and introduce further concepts, some ask the reader to furnish or complete proofs
+omitted in the text, and some are essay questions which implicitly ask the reader to seek answers in other sources. Problems marked . are more difficult or more
+peripheral to the main ideas. Most of these problems are included in the weekly
+problem sets that are an integral part of the course at Chicago. In fact, doing the
+problems is the heart of the course. (There are no exams and no grades; students
+are strongly encouraged to work together, and more work is assigned than a student
+can reasonably be expected to complete working alone.) The reader is urged to try
+most of the problems: this is the way to learn the material. The lectures focus on
+the ideas; their assimilation requires more calculational examples and applications
+than are included in the text.
+I have ended with a brief and idiosyncratic guide to the literature for the reader
+interested in going further in algebraic topology.
+These notes have evolved over many years, and I claim no originality for most
+of the material. In particular, many of the problems, especially in the more classical
+chapters, are the same as, or are variants of, problems that appear in other texts.
+Perhaps this is unavoidable: interesting problems that are doable at an early stage
+of the development are few and far between. I am especially aware of my debts to
+earlier texts by Massey, Greenberg and Harper, Dold, and Gray.
+I am very grateful to John Greenlees for his careful reading and suggestions,
+especially of the last three chapters. I am also grateful to Igor Kriz for his sugges-
+tions and for trying out the book at the University of Michigan. By far my greatest
+debt, a cumulative one, is to several generations of students, far too numerous to
+name. They have caught countless infelicities and outright blunders, and they have
+contributed quite a few of the details. You know who you are. Thank you.";"Algebraic topology is a basic part of modern mathematics, and some knowledge of this area is indispensable for any advanced work relating to geometry, including topology itself, differential geometry, algebraic geometry, and Lie groups. This book provides a detailed treatment of algebraic topology both for teachers of the subject and for advanced graduate students in mathematics either specializing in this area or continuing on to other fields.
+
+J. Peter May's approach reflects the enormous internal developments within algebraic topology over the past several decades, most of which are largely unknown to mathematicians in other fields. But he also retains the classical presentations of various topics where appropriate. Most chapters end with problems that further explore and refine the concepts presented. The final four chapters provide sketches of substantial areas of algebraic topology that are normally omitted from introductory texts, and the book concludes with a list of suggested readings for those interested in delving further into the field.";
+26;Topología algebraica básica;Francisco Javier Turiel Sandín, Antonio Díaz Ramos;Spanish;2022;Spain;Universidad de Málaga;175;"Este libro consiste en una introduccion al campo de la Topología Algebraica y su
+contenido está disenado para un curso cuatrimestral de un Grado Universitario.
+Los temas desarrollados parten de una base de conocimiento en Topologia General
+o de conjuntos y en Teoría de Grupos, y son inicio de otros estudios en Análisis y
+Geometría.
+
+El origen de la Topologia Algebraica sin duda lo debemos al trabajo de Henri
+Poincare en su obra de 1895 ""Analysis Situs"", en la cual introdujo los conceptos
+de homología, homotopía y grupo fundamental (James 1999, Chapter 6, Chapter
+18). Aunque las nociones de homología y homotopía poseen cierto paralelismo en
+sus definiciones, no son equivalentes. Por ejemplo, el siguiente dibujo muestra un
+lazo contenido en (la superficie de) un doble toro. Este lazo es homólogo a cero,
+es decir, es el borde de la combinacion de varios triangulos, pero no es homotopo
+a cero, es decir, el lazo no se puede contraer a un punto.
+
+Este manual trata el grupo fundamental, el cual es un objeto algebraico que
+se define en términos de homotopía; los grupos de homología y los grupos de
+homotopia superior, siendo estos ultimos la generalizacion del grupo fundamental
+a dimensiones mayores que 1, se pueden consultar en tratados mas avanzados sobre
+Topología Algebraica como (Rotman 1988), (Massey 1991) o (R. Bott 1982).
+El libro esta dividido en tres capítulos principales: grupo fundamental, Teorema
+de Seifert-Van Kampen y espacios recubridores, y un cuarto capítulo consistente
+en un breve esbozo de los grupos de homotopia superior. El Capitulo I contiene
+la definicion de homotopía así como el estudio basico del grupo fundamental. Este grupo se puede asociar a cualquier espacio topologico dado, y mide como
+de enredados se encuentran los lazos que contiene dicho espacio. Por ejemplo, el
+grupo fundamental de (la superficie de) una esfera de dimensión 2 es trivial, ya que
+todo lazo se puede deformar a un punto. Sin embargo, el grupo fundamental del
+círculo (dimensión 1) es el grupo de los enteros con la suma, (Z, +), ya que lazos
+que giran numeros de vueltas distintos alrededor del círculo no se pueden deformar
+uno en otro.
+En el Capítulo II se introduce el Teorema de Seifert-Van Kampen, una herramien-
+ta imprescindible para determinar el grupo fundamental de multitud de espacios
+interesantes como el siguiente, el cual consiste en (las superficies de) dos esferas
+de dimensión 2 unidas por un punto,
+
+Además, en este mismo capítulo, se describe la clasificación de las superficies
+conexas y compactas con o sin borde, se introduce la caracteristica de Euler-
+Poincare y su aplicacion a los sólidos platonicos, asi como el comportamiento del
+grupo fundamental bajo adjuncion de celdas. En el Capítulo III, se introducen
+un tipo particular de espacios denominados espacios recubridores y se investiga su
+relación con el grupo fundamental. En la mayoría de situaciones existe el espacio
+recubridor universal, el cual tiene propiedades muy buenas y se caracteriza por
+tener grupo fundamental trivial. Un ejemplo de esta situacion es que la recta real
+(I) es el espacio recubridor universal del círculo, En el cuarto y último capítulo se dan unas pinceladas sobre los grupos de ho-
+motopía superior y, en particular, se discuten brevemente los grupos de homotopía
+superior de esferas. Al final de cada capitulo se incluye una breve nota historica
+sobre el contenido del mismo.
+
+Prerequisitos: para la adecuada comprension de este texto se supone al lector
+familiarizado con las siguientes nociones:
+de Topología General: topología, espacio topológico, abierto de una topología,
+interior de un subconjunto, aplicación continua, lema de pegado para aplicaciones
+continuas, homeomorfismo, topología producto, topología final, topología cociente,
+recubrimiento, compacidad, espacio Hausdorff, conexidad, arcoconexidad, lema de
+Lebesgue, diámetro de un subconjunto en un espacio métrico,
+de Teoría de Grupos: grupo, grupo abeliano, conjugación en un grupo, subgrupo
+normal, grupo cociente, homomorfismo de grupos, isomorfismo de grupos.
+
+Notación: a lo largo de este trabajo se usan las siguientes notaciones y defini-
+ciones. Cuando procede, se indica donde se introduce la nocion en el texto.";La Topología Algebraica es una rama de las matemáticas que se originó a mediados del siglo pasado y estudia las propiedades de las figuras que no varían bajo deformaciones continuas. Este manual contiene material para un curso semestral del Grado en Matemáticas, así como contenidos opcionales. Las nociones centrales sobre las que se articula son la homotopía, grupo fundamental, Teorema de Seifert-Van Kampen y espacios recubridores. El recorrido detallado de estos conceptos se enriquece con los de superficie, característica de Euler-Poincaré, adjunción de celdas o grupos de homotopía superior. Para su aprovechamiento se recomiendan conocimientos previos de Topología General y de Teoría de Grupos. Se incluyen numerosos ejemplos y ejercicios, así como notas históricas, incluyendo comentarios sobre el origen de las nociones de homotopía y grupo fundamental, la construcción de triangulaciones y de la esfera homológica de Poincaré.;
+27;Introducción a la topología general;José Luis Flores Dorado, Jónatan Herrera Fernández, Francisco Javier Turiel Sandín;Spanish;2018;Spain;Universidad de Málaga;161;"La Topología es la rama de las Matemáticas dedicada al estudio de las
+propiedades de los objetos geométricos que quedan inalteradas bajo
+transformaciones continuas. La base de esta disciplina, formada por una
+serie de definiciones y construcciones básicas de teoría de conjuntos, recibe
+el nombre de Topología General. Su estudio requiere un alto grado de
+abstracción que frecuentemente entra en conflicto con la falta experiencia de
+los estudiantes que por primera vez se enfrentan a ella. Como consecuencia
+el índice de fracaso es alto.
+Este libro contiene una introducción a los contenidos básicos de la
+Topología General: espacios topológicos, topologías inducidas, espacios
+conexos, espacios compactos y axiomas de separación. Además, incluye un
+apéndice final sobre Ordinales y Cardinales. Se trata de un texto especialmente
+adaptado para ser impartido en un curso semestral a estudiantes noveles en
+esta rama de las Matemáticas. En su elaboración se ha prestado especial
+atención a las sugerencias de los propios estudiantes, recopiladas mediante
+un proyecto de innovación docente desarrollado a lo largo de varios cursos
+académicos. El resultado es un texto concebido para facilitar en la medida de
+lo posible el primer contacto del estudiante con la Topología General.
+Este libro también contiene una serie de colecciones de problemas
+distribuidas por capítulos, además de una colección final de problemas de
+recapitulación. Los problemas, de diferentes niveles, han sido seleccionados
+para permitir al estudiante practicar y profundizar en los conocimientos
+adquiridos en cada capítulo.
+Aunque esta obra se dirige principalmente a estudiantes del Grado de
+Matemáticas, también puede resultar de utilidad a alumnos de otros estudios
+que requieran una introducción concisa pero relativamente completa a los
+fundamentos de la Topología General.";Este libro es el resultado de un proyecto de innovación docente desarrollado por los autores durante los cursos académicos 11/12 y 12/13 en la Facultad de Ciencias de la Universidad de Málaga. Se trata de unas notas que pretenden recoger los conocimientos básicos sobre Topología General que los estudiantes del Grado en Matemáticas deben adquirir durante su formación. En su elaboración, los autores se han ayudado de la participación activa de los estudiantes, que sirviéndose de un blog de la asignatura previamente diseñado por los autores, han ido publicando sus propuestas para mejorar las notas, como la inclusión de ejemplos aclaratorios, guras ilustrativas, así como el desarrollo más detallado de algunos argumentos. El temario que aquí se recoge está dividido en cinco capítulos sobre Topología General propiamente dicha, más un apéndice final sobre Ordinales y Cardinales en el que tratamos con una cierta amplitud esta cuestión transversal y que, por tanto, admite diversos niveles de lectura según los intereses de cada persona. Al final de cada capítulo se ha incluido una colección de ejercicios cuya realización permitirá al lector familiarizarse con las nociones introducidas, aplicar los resultados obtenidos, así como desarrollar su capacidad para elaborar argumentos y construir contraejemplos. Estas notas se han basado en diversas fuentes: desde la experiencia docente de los autores y de otros compañeros del Departamento de Álgebra, Geometría y Topología de la Universidad de Málaga, hasta los numerosos textos consultados. En la bibliografía hemos incluido sólo aquellos textos que, por su interés y accesibilidad, pueden ayudar al alumno a complementar estas notas.;
+28;Basic Topology;M.A. Armstrong;English;2013;United States of America;Springer New York;251;"This is a topology book for undergraduates, and in writing it I have had two
+aims in mind. Firstly, to make sure the student sees a variety of different tech-
+niques and applications involving point set, geometric, and algebraic topology,
+without delving too deeply into any particular area. Secondly, to develop the
+reader's geometrical insight; topology is after all a branch of geometry.
+The prerequisites for reading the book are few, a sound first course in real
+analysis (as usual!), together with a knowledge of elementary group theory and
+linear algebra. A reasonable degree of 'mathematical maturity' is much more
+important than any previous knowledge of topology.
+The layout is as follows. There are ten chapters, the first of which is a short
+essay intended as motivation. Each of the other chapters is devoted to a single
+important topic, so that identification spaces, the fundamental group, the idea of
+a triangulation, surfaces, simplicial homology, knots and covering spaces, all
+have a chapter to themselves.
+Some motivation is surely necessary. A topology book at this level which
+begins with a set of axioms for a topological space, as if these were an integral
+part of nature, is in my opinion doomed to failure. On the other hand, topology
+should not be presented as a collection of party tricks (colouring knots and
+maps, joining houses to public utilities, or watching a fly escape from a Klein
+bottle). These things all have their place, but they must be shown to fit into a
+unified mathematical theory, and not remain dead ends in themselves. For this
+reason, knots appear at the end of the book, and not at the beginning. It is not
+the knots which are so interesting, but rather the variety of techniques needed
+to deal with them.
+Chapter 1 begins with Euler's theorem for polyhedra, and the theme of the
+book is the search for topological invariants of spaces, together with techniques
+for calculating them. Topology is complicated by the fact that something which
+is, by its very nature, topologically invariant is usually hard to calculate, and
+vice versa the invariance of a simple number like the Euler characteristic can
+involve a great deal of work.
+The balance of material was influenced by the maxim that a theory and its
+payoff in terms of applications should, wherever possible, be given equal weight.
+For example, since homology theory is a good deal of trouble to set up (a whole
+chapter), it must be shown to be worth the effort (a whole chapter of applica-
+tions). Moving away from a topic is always difficult, and the temptation to
+include more and more is hard to resist. But to produce a book of reasonable
+length some topics just have to go; I mention particularly in this respect the
+omission of any systematic method for calculating homology groups. In formulating definitions, and choosing proofs, I have not always taken the
+shortest path. Very often the version of a definition or result which is most
+convenient to work with, is not at all natural at first sight, and this is above all
+else a book for beginners.
+Most of the material can be covered in a one-year course at third-year
+(English) undergraduate level. But there is plenty of scope for shorter courses
+involving a selection of topics, and much of the first half of the book can be
+taught to second-year students. Problems are included at the end of just about
+every section, and a short bibliography is provided with suggestions for parallel
+reading and as to where to go next.
+
+The material presented here is all basic and has for the most part appeared
+elsewhere. If I have made any contribution it is one of selection and presentation.
+Two topics deserve special mention. I first learned about the Alexander
+polynomial from J. F. P. Hudson, and it was E. C. Zeeman who showed me
+how to do surgery on surfaces. To both of them, and particularly to Christopher
+Zeeman for his patience in teaching me topology, I offer my best thanks.
+I would also like to thank R. S. Roberts and L. M. Woodward for many
+useful conversations, Mrs J. Gibson for her speed and skill in producing the
+manuscript, and Cambridge University Press for permission to reproduce the
+quotation from Hardy's 'A Mathematician's Apology' which appears at the
+beginning of Chapter 1. Finally, a special word of thanks to my wife Anne Marie
+for her constant encouragement.";In this broad introduction to topology, the author searches for topological invariants of spaces, together with techniques for calculating them. Students with knowledge of real analysis, elementary group theory, and linear algebra will quickly become familiar with a wide variety of techniques and applications involving point-set, geometric, and algebraic topology. Over 139 illustrations and more than 350 problems of various difficulties will help students gain a rounded understanding of the subject.;
+29;General Topology;Stephen Willard;English;2004;United States of America;Courier Corporation;369;"This book is designed to develop the fundamental concepts of general topology
+which are the basic tools of working mathematicians in a variety of fields. The
+material here is sufficient for a variety of one- or two-semester courses, and pre-
+supposes a student who has successfully mastered the material of a rigorous
+course in advanced calculus or real analysis. Thus it is addressed primarily to
+the beginning graduate student and the good undergraduate.
+A principal goal here has been to seek some sort of balance, in the treatment,
+between two broad areas into which general topology might (rather arbitrarily
+and, of course, inaccurately) be divided. The first, which could be called ""con-
+tinuous topology"", centers on the results about compactness and metrization which
+are the indispensable tools of the modern analyst. This is what Kelley has labeled
+""what every young analyst should know"", and is represented here by sections on
+convergence, compactness, metrization and complete metric spaces, uniform
+spaces and function spaces. The second area, which might be called ""geometric
+topology"", is primarily concerned with the connectivity properties of topological
+spaces and provides the cores of results from general topology which are necessary
+preparation for later courses in geometry and algebraic topology. This core is
+formed here by a series of nine sections on connectivity properties, topological
+characterization theorems and homotopy theory. By suitable surgical interven-
+tion, mixed audiences can be taught a mixture of the two approaches, using
+whatever recipe the instructor likes best. To aid in the concoction of such recipes
+this preface is followed by a table of some of the important topics in the book
+together with a list of the material which is prerequisite for each.
+While trying to maintain the balance just described, I have also tried to keep in
+mind the potential uses of such a book both as a text and as a reference source.
+Thus, in a concession to pedagogy, I have paced the book rather more slowly at
+the beginning than at the end and have concentrated motivational comments at
+the beginning. I have also attempted to keep the pedagogical lines of force
+transparent by paring the material of each section down to what I believe is
+fundamental. At the same time, I have included a large selection of exercises (over
+340, each containing several parts), which provide drill in the techniques developed
+in the text, develop limiting counterexamples and provide extensions of, and parallels to, the theory presented in the text. Some of the ""theoretical"" exercises
+are suitable for extended development and discussion in the classroom, and all
+should enhance the value of the book as a reference source. Worth particular
+mention are the exercises on normed linear spaces and topological groups, and
+many of the exercises in the sections on compactness, compactification, metrization
+and the Stone-Weierstrass theorem. To facilitate its use as a reference source, I
+have included at the end of the book a collection of background notes for each
+section, a large (but certainly not exhaustive) bibliography and an index as
+comprehensive as my patience would allow.
+The primary organization of the book is into forty-four sections; chapter
+headings are provided, but not as a referencing device; they serve only to collect
+the sections into coherent groups. Within each section, the definitions, examples
+and theorems are further numbered consecutively so that Theorem 25.3 appears
+as the third item (not necessarily the third theorem) in Section 25. The one excep-
+tion to this rule is Section 1, on set theory, where the material is somewhat con-
+densed and the numbers 1.1, 1.2, ... serve to designate subsections rather than
+specific results. One note of caution seems advisable. A reference to a theorem
+number only, omitting the word ""theorem"", should serve as a warning that the
+relevant observation may be made in the remarks following the proof of the
+theorem, rather than in the statement of the theorem itself. (This happens
+infrequently, however, and most references, even of this type, are to the numbered
+theorem itself.) Each section ends with a set of exercises, lettered consecutively;
+most exercises consist of several parts. A reference to 3E is a reference to the
+fifth exercise in Section 3; where more precision is needed, 3E.3 is used to designate
+the third part of this exercise.
+A few notational and terminological conventions deserve special mention.
+Following the lead of Halmos and Kelley, we replace the cumbersome ""if and
+only if"" by ""iff"" and denote the end of a proof by . When discussing statements
+of the form ""P iff Q"", we occasionally use ""necessity"" to mean ""if P then Q""
+and ""sufficiency"" to mean ""P if Q"". Square brackets are used nonmathematically
+in two contexts in this book. At the end of an exercise, they enclose hints to the
+solution of that exercise, and placed at the end of an item in the bibliography, they enclose a reference to the review of that item in the Mathematical Reviews
+or (for items written between 1930 and 1940) the Zentralblatt.
+Anyone who writes a book of this sort accumulates a sea of outstanding
+debts. My own personal sea has been fed by more rivers of kindness than I can
+count; many have no doubt achieved the status of underground streams and been
+forgotten. The one I cannot forget created the sea long before this project was
+conceived, and I here acknowledge my greatest debt to A. H. Stone. Jen suis pas
+digne.
+The presentation here has been affected by countless conversations with
+friends and colleagues, who were not always aware they were speaking for
+posterity. I apologize, mentioning particularly Donald Plank, Melvin Henriksen,
+W. W. Comfort, Don Johnson, Ta Sun Wu, John Isbell, Anthony Hager and
+Phillip Nanzetta. A great many students deserve my thanks for stoically suffering
+through earlier versions of the manuscript: These include my own at Lehigh,
+Case Western Reserve and the University of Alberta, as well as those of Professor
+Johnson at New Mexico State University and Professor Comfort at Wesleyan
+University. Especially, parts of the manuscript were assiduously edited by Robert
+Shurtleff, and critically reviewed by the students in Professor Comfort's class.
+They will, I think, recognize their influence in the ultimate presentation.
+If I mention the students who have suffered through one or another of the
+early versions of this manuscript, I cannot neglect my wife, Mary, who has
+suffered through every version, both as wife and as proof reader.
+The typing was done by Elizabeth Roach and Rosemary Pappano. Virtually
+every mistake that survived their typing was my own and I am shaken to report
+that they caught several of my best and most subtle errors, mathematical and
+otherwise.
+Case Western Reserve University deserves my thanks for making it possible
+for me to avoid dividing my time and myself between the classroom and prepara-
+tion of this manuscript in the fall of 1968. Parts of the manuscript were prepared
+during my tenures on several grants from the National Science Foundation.";"Among the best available reference introductions to general topology, this volume is appropriate for advanced undergraduate and beginning graduate students. Its treatment encompasses two broad areas of topology: ""continuous topology,"" represented by sections on convergence, compactness, metrization and complete metric spaces, uniform spaces, and function spaces; and ""geometric topology,"" covered by nine sections on connectivity properties, topological characterization theorems, and homotopy theory. Many standard spaces are introduced in the related problems that accompany each section (340 exercises in all). The text's value as a reference work is enhanced by a collection of historical notes, a bibliography, and index. 1970 edition. 27 figures.";
+30;Topology;James R. Munkres;English;2000;United States of America;Prentice Hall;537;"This book is intended as a text for a one- or two-semester introduction to topology, at
+the senior or first-year graduate level.
+The subject of topology is of interest in its own right, and it also serves to lay the
+foundations for future study in analysis, in geometry, and in algebraic topology. There
+is no universal agreement among mathematicians as to what a first course in topology
+should include; there are many topics that are appropriate to such a course, and not all
+are equally relevant to these differing purposes. In the choice of material to be treated,
+I have tried to strike a balance among the various points of view.
+Prerequisites. There are no formal subject matter prerequisites for studying most of
+this book. I do not even assume the reader knows much set theory. Having said that,
+I must hasten to add that unless the reader has studied a bit of analysis or ""rigorous
+calculus,"" much of the motivation for the concepts introduced in the first part of the
+book will be missing. Things will go more smoothly if he or she already has had some
+experience with continuous functions, open and closed sets, metric spaces, and the
+like, although none of these is actually assumed. In Part II, we do assume familiarity
+with the elements of group theory.
+Most students in a topology course have, in my experience, some knowledge of
+the foundations of mathematics. But the amount varies a great deal from one student
+to another. Therefore, I begin with a fairly thorough chapter on set theory and logic. It
+starts at an elementary level and works up to a level that might be described as ""semi-
+sophisticated."" It treats those topics (and only those) that will be needed later in the
+book. Most students will already be familiar with the material of the first few sections,
+but many of them will find their expertise disappearing somewhere about the middle of the chapter. How much time and effort the instructor will need to spend on this
+chapter will thus depend largely on the mathematical sophistication and experience of
+the students. Ability to do the exercises fairly readily (and correctly!) should serve as
+a reasonable criterion for determining whether the student's mastery of set theory is
+sufficient for the student to begin the study of topology.
+Many students (and instructors!) would prefer to skip the foundational material
+of Chapter 1 and jump right in to the study of topology. One ignores the foundations,
+however, only at the risk of later confusion and error. What one can do is to treat
+initially only those sections that are needed at once, postponing the remainder until
+they are needed. The first seven sections (through countability) are needed throughout
+the book; I usually assign some of them as reading and lecture on the rest. Sections 9
+and 10, on the axiom of choice and well-ordering, are not needed until the discussion
+of compactness in Chapter 3. Section 11, on the maximum principle, can be postponed
+even longer; it is needed only for the Tychonoff theorem (Chapter 5) and the theorem
+on the fundamental group of a linear graph (Chapter 14).
+How the book is organized. This book can be used for a number of different courses.
+I have attempted to organize it as flexibly as possible. so as to enable the instructor to
+follow his or her own preferences in the matter.
+Part I, consisting of the first eight chapters, is devoted to the subject commonly
+called general topology. The first four chapters deal with the body of material that,
+in my opinion, should be included in any introductory topology course worthy of the
+name. This may be considered the ""irreducible core"" of the subject, treating as it does
+set theory, topological spaces, connectedness, compactness (through compactness of
+finite products), and the countability and separation axioms (through the Urysohn
+metrization theorem). The remaining four chapters of Part I explore additional topics;
+they are essentially independent of one another, depending on only the core material
+of Chapters 1-4. The instructor may take them up in any order he or she chooses.
+Part II constitutes an introduction to the subject of Algebraic Topology. It depends
+on only the core material of Chapters 1-4. This part of the book treats with some
+thoroughness the notions of fundamental group and covering space, along with their
+many and varied applications. Some of the chapters of Part II are independent of one
+another; the dependence among them is expressed in the following diagram: Certain sections of the book are marked with an asterisk; these sections may be
+omitted or postponed with no loss of continuity. Certain theorems are marked sim-
+ilarly. Any dependence of later material on these asterisked sections or theorems is
+indicated at the time, and again when the results are needed. Some of the exercises
+also depend on earlier asterisked material, but in such cases the dependence is obvious.
+Sets of supplementary exercises appear at the ends of several of the chapters. They
+provide an opportunity for exploration of topics that diverge somewhat from the main
+thrust of the book; an ambitious student might use one as a basis for an independent
+paper or research project. Most are fairly self-contained, but the one on topological
+groups has as a sequel a number of additional exercises on the topic that appear in later
+sections of the book.
+Possible course outlines. Most instructors who use this text for a course in general
+topology will wish to cover Chapters 1-4, along with the Tychonoff theorem in Chap-
+ter 5. Many will cover additional topics as well. Possibilities include the following:
+the Stone-Cech compactification (§38), metrization theorems (Chapter 6), the Peano
+curve (§44), Ascoli's theorem (§45 and/or §47), and dimension theory (§50). I have,
+in different semesters, followed each of these options.
+For a one-semester course in algebraic topology, one can expect to cover most of
+Part II.
+It is also possible to treat both aspects of topology in a single semester, although
+with some corresponding loss of depth. One feasible outline for such a course would
+consist of Chapters 1-3, followed by Chapter 9; the latter does not depend on the
+material of Chapter 4. (The non-asterisked sections of Chapters 10 and 13 also are
+independent of Chapter 4.)
+Comments on this edition. The reader who is familiar with the first edition of this
+book will find no substantial changes in the part of the book dealing with general
+topology. I have confined myself largely to ""fine-tuning"" the text material and the
+exercises. However, the final chapter of the first edition, which dealt with algebraic
+topology, has been substantially expanded and rewritten. It has become Part II of this
+book. In the years since the first edition appeared, it has become increasingly common
+to offer topology as a two-term course, the first devoted to general topology and the
+second to algebraic topology. By expanding the treatment of the latter subject, I have
+intended to make this revision serve the needs of such a course.
+Acknowledgments. Most of the topologists with whom I have studied, or whose
+books I have read, have contributed in one way or another to this book; I mention
+only Edwin Moise, Raymond Wilder, Gail Young, and Raoul Bott, but there are many
+others. For their helpful comments concerning this book, my thanks to Ken Brown,
+Russ McMillan, Robert Mosher, and John Hemperly, and to my colleagues George
+Whitehead and Kenneth Hoffman.
+The treatment of algebraic topology has been substantially influenced by the excel-
+lent book by William Massey [M], to whom I express appreciation. Finally, thanks are due Adam Lewenberg of MacroTeX for his extraordinary skill and patience in setting
+text and juggling figures.
+But most of all, to my students go my most heartfelt thanks. From them I learned
+at least as much as they did from me; without them this book would be very different.
+J.R.M.";This introduction to topology provides separate, in-depth coverage of both general topology and algebraic topology. Includes many examples and figures. GENERAL TOPOLOGY. Set Theory and Logic. Topological Spaces and Continuous Functions. Connectedness and Compactness. Countability and Separation Axioms. The Tychonoff Theorem. Metrization Theorems and paracompactness. Complete Metric Spaces and Function Spaces. Baire Spaces and Dimension Theory. ALGEBRAIC TOPOLOGY. The Fundamental Group. Separation Theorems. The Seifert-van Kampen Theorem. Classification of Surfaces. Classification of Covering Spaces. Applications to Group Theory. For anyone needing a basic, thorough, introduction to general and algebraic topology and its applications.;
